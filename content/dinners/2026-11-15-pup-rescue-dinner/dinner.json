@@ -2,7 +2,7 @@
   "date": "2026-11-15",
   "title": "The Pup Rescue Dinner",
   "slug": "pup-rescue-dinner",
-  "guests": "Family incl. kids",
+  "guests": "8 adults, 2 kids",
   "theme": "Pup Rescue (Paw Patrol night, theme by Tess)",
   "tags": [
     "Pasta",
@@ -19,7 +19,7 @@
   "courses": [
     {
       "label": "Appetizer",
-      "dish": "Bruschetta",
+      "dish": "Bruschetta & Caprese Bites",
       "source": null,
       "adaptations": []
     },
@@ -38,7 +38,9 @@
         "page": 165,
         "title": "Mapo Tofu Cascatelli"
       },
-      "adaptations": []
+      "adaptations": [
+        "Doubled, with half made using plant-based ground meat for a non-meat eater"
+      ]
     },
     {
       "label": "Kids",
