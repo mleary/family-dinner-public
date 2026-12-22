@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-25",
+  "title": "Christmas Morning Breakfast",
+  "slug": "christmas-morning-breakfast",
+  "guests": null,
+  "theme": "Christmas morning at the Leary House",
+  "tags": [
+    "Breakfast",
+    "Holiday"
+  ],
+  "summary": "Sticky buns and bagels before the presents, then casseroles, bacon and fruit at 9:30, with coffee and a mimosa bar all morning.",
+  "style": {
+    "bg": "#FFFAF0",
+    "ink": "#1D2B24",
+    "accent": "#B34A3E",
+    "display_font": "Playfair Display"
+  },
+  "courses": [
+    {
+      "label": "Before the Presents",
+      "dish": "Sticky Buns & Bagels",
+      "source": null,
+      "adaptations": []
+    },
+    {
+      "label": "Breakfast",
+      "dish": "Sausage & Egg Casserole",
+      "source": null,
+      "adaptations": []
+    },
+    {
+      "label": "Breakfast",
+      "dish": "Spinach Casserole",
+      "source": null,
+      "adaptations": []
+    },
+    {
+      "label": "Breakfast",
+      "dish": "Bacon & Fresh Fruit",
+      "source": null,
+      "adaptations": []
+    },
+    {
+      "label": "All Morning Long",
+      "dish": "Coffee, Mimosa Bar & Festive Cheer",
+      "source": null,
+      "adaptations": []
+    }
+  ]
+}

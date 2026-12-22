@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-06",
+  "title": "The Soft Landing",
+  "slug": "soft-landing",
+  "guests": "7 adults, 2 kids",
+  "theme": "Post-travel, post-Thanksgiving recovery with an easy airplane landing",
+  "tags": [
+    "Steak",
+    "Salmon",
+    "Sous Vide",
+    "Recovery"
+  ],
+  "summary": "A slow descent after a week of travel and Thanksgiving — Ann-Marie's salad, sous vide flank and hot honey salmon with chimichurri, and roasted carrots and cauliflower.",
+  "style": {
+    "bg": "#F7EFE3",
+    "ink": "#1D2B45",
+    "accent": "#D0704E",
+    "display_font": "DM Serif Display"
+  },
+  "courses": [
+    {
+      "label": "Salad",
+      "dish": "Salad à la Ann-Marie",
+      "source": null,
+      "adaptations": [],
+      "notes": "Ann-Marie's house salad"
+    },
+    {
+      "label": "Main",
+      "dish": "Sous Vide Flank Steak & Hot Honey Salmon",
+      "source": null,
+      "adaptations": [],
+      "notes": "Flank steak sous vide and seared hard, hot honey-glazed salmon, chimichurri for both"
+    },
+    {
+      "label": "Side",
+      "dish": "Roasted Carrots & Cauliflower",
+      "source": null,
+      "adaptations": [],
+      "notes": "Honey-cumin carrots and smoky cauliflower with a garlic-yogurt drizzle"
+    }
+  ]
+}
