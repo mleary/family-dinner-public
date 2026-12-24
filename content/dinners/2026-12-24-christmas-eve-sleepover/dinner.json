@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-24",
+  "title": "Christmas Eve Sleepover",
+  "slug": "christmas-eve-sleepover",
+  "guests": null,
+  "theme": "Christmas Eve sleepover with Chinese takeout",
+  "tags": [
+    "Takeout",
+    "Chinese",
+    "Holiday"
+  ],
+  "summary": "The traditional Christmas Eve order from Chen's Chinese Restaurant, then gift wrapping, bourbon, and a sleepover.",
+  "style": {
+    "bg": "#0E3B34",
+    "ink": "#FFFDF8",
+    "accent": "#D7263D",
+    "display_font": "Shrikhand"
+  },
+  "courses": [
+    {
+      "label": "Appetizer",
+      "dish": "Egg Rolls",
+      "source": null,
+      "adaptations": []
+    },
+    {
+      "label": "Appetizer",
+      "dish": "Pork Dumplings",
+      "source": null,
+      "adaptations": []
+    },
+    {
+      "label": "Appetizer",
+      "dish": "Chicken Lettuce Wraps",
+      "source": null,
+      "adaptations": []
+    },
+    {
+      "label": "Appetizer",
+      "dish": "Wonton Soup",
+      "source": null,
+      "adaptations": []
+    },
+    {
+      "label": "Main",
+      "dish": "Crispy Sesame Beef",
+      "source": null,
+      "adaptations": []
+    },
+    {
+      "label": "Main",
+      "dish": "Orange Chicken",
+      "source": null,
+      "adaptations": []
+    },
+    {
+      "label": "Main",
+      "dish": "Sweet & Sour Chicken",
+      "source": null,
+      "adaptations": []
+    },
+    {
+      "label": "Main",
+      "dish": "Shrimp Fried Rice",
+      "source": null,
+      "adaptations": []
+    },
+    {
+      "label": "Main",
+      "dish": "Pork Lo Mein",
+      "source": null,
+      "adaptations": []
+    },
+    {
+      "label": "Main",
+      "dish": "Shrimp Chow Fun",
+      "source": null,
+      "adaptations": []
+    },
+    {
+      "label": "Nightcap",
+      "dish": "Bourbon",
+      "source": null,
+      "adaptations": []
+    }
+  ]
+}
